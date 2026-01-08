@@ -1,0 +1,833 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rodent Removal Specialists - Proteck Wildlife Solutions, LLC</title>
+    <meta name="description" content="Expert rodent removal specialists in Winter Springs, FL. Professional rat control, wildlife removal, and dead animal removal services. Call 407-606-5117 today.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2C2C2C;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #F5F3EF;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5F3EF 100%);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(76, 110, 68, 0.15);
+            z-index: 1000;
+            animation: slideDown 0.6s ease-out;
+            border-bottom: 2px solid #8B7355;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            box-shadow: 0 8px 20px rgba(139, 115, 85, 0.4);
+            border: 3px solid #8B7355;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            color: #4C6E44;
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-header {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-phone {
+            background: linear-gradient(135deg, #8B7355 0%, #7A6347 100%);
+            color: #FFFFFF;
+            box-shadow: 0 4px 15px rgba(139, 115, 85, 0.4);
+        }
+
+        .btn-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(139, 115, 85, 0.6);
+        }
+
+        .btn-website {
+            background: transparent;
+            color: #4C6E44;
+            border: 2px solid #4C6E44;
+        }
+
+        .btn-website:hover {
+            background: #4C6E44;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #4C6E44 0%, #3D5837 50%, #2E4229 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(139, 115, 85, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(139, 115, 85, 0.1) 0%, transparent 50%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #F5F3EF;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subheading {
+            font-size: 1.5rem;
+            color: #C9B591;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-hero {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #8B7355 0%, #7A6347 100%);
+            color: #FFFFFF;
+            box-shadow: 0 6px 25px rgba(139, 115, 85, 0.5);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(139, 115, 85, 0.7);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #C9B591;
+            border: 2px solid #C9B591;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(201, 181, 145, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: #4C6E44;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #3D5837;
+            text-align: center;
+            margin-bottom: 4rem;
+            font-family: 'Arial', sans-serif;
+            font-weight: 300;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text a {
+            color: #4C6E44;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .about-text a:hover {
+            color: #8B7355;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(76, 110, 68, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(76, 110, 68, 0.3);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5F3EF 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(76, 110, 68, 0.1);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(139, 115, 85, 0.2);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 45px rgba(76, 110, 68, 0.2);
+            border-color: #8B7355;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: #4C6E44;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.7;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .service-card a {
+            color: #4C6E44;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .service-card a:hover {
+            color: #8B7355;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .blog-article {
+            background: #FFFFFF;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(76, 110, 68, 0.1);
+            border-left: 4px solid #8B7355;
+            transition: all 0.3s ease;
+        }
+
+        .blog-article:hover {
+            box-shadow: 0 12px 35px rgba(76, 110, 68, 0.2);
+            transform: translateX(5px);
+        }
+
+        .blog-article h3 {
+            font-size: 1.8rem;
+            color: #4C6E44;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .blog-article p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(76, 110, 68, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 6px 25px rgba(76, 110, 68, 0.15);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, #4C6E44 0%, #3D5837 100%);
+            color: #F5F3EF;
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: linear-gradient(135deg, #3D5837 0%, #4C6E44 100%);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            color: #C9B591;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 2rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 1.5rem 2rem;
+        }
+
+        .faq-answer p {
+            color: #2C2C2C;
+            line-height: 1.7;
+        }
+
+        /* Location Section */
+        .location-content {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(76, 110, 68, 0.2);
+            height: 500px;
+            width: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2C2C2C 0%, #1F1F1F 100%);
+            color: #F5F3EF;
+            padding: 4rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(76, 110, 68, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(139, 115, 85, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-section {
+            text-align: center;
+        }
+
+        .footer-section h3 {
+            color: #C9B591;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #F5F3EF;
+            text-decoration: none;
+            line-height: 2;
+            font-family: 'Arial', sans-serif;
+            display: block;
+            transition: all 0.3s ease;
+            margin: 0.5rem 0;
+        }
+
+        .footer-section a:hover {
+            color: #C9B591;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(201, 181, 145, 0.3);
+            color: #C9B591;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+            z-index: 1;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid,
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subheading {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .about-images {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll Animation */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="https://s.floomby.com/uploads/s/080126/307L0K8A.jpg?download=1&name=Screenshot-08-01-2026%2004:22:25.jpg" alt="Proteck Wildlife Solutions Logo" class="logo">
+                <div class="brand-name">Proteck Wildlife Solutions, LLC</div>
+            </div>
+            <div class="header-buttons">
+                <a href="tel:407-606-5117" class="btn-header btn-phone">Call: 407-606-5117</a>
+                <a href="http://proteckwildlifesolutions.com/" target="_blank" class="btn-header btn-website">Visit Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Expert Rodent Removal Specialists</h1>
+            <p class="hero-subheading">Professional rat control, wildlife removal, and humane animal solutions for Winter Springs, Orlando, and Lake Mary, FL.</p>
+            <div class="hero-cta">
+                <a href="https://proteckwildlifesolutions.com/contact/" class="btn-hero btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="animate-on-scroll">
+        <h2 class="section-title">About Proteck Wildlife Solutions, LLC</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>At Proteck Wildlife Solutions, LLC, we are trusted <a href="https://maps.app.goo.gl/JTFkAw2zjo8jBuY17" target="_blank"><strong>rodent removal specialists</strong></a> serving Winter Springs, Orlando, Lake Mary, and surrounding areas in Central Florida. Our mission is to provide safe, humane, and effective wildlife control solutions that protect your home, family, and property from unwanted pests and animals.</p>
+                
+                <p>As experienced <a href="http://proteckwildlifesolutions.com/" target="_blank"><strong>rodent removal specialists</strong></a>, we understand the stress and health risks that rat infestations bring to homeowners. Our team utilizes proven techniques and advanced equipment to eliminate rats, roof rats, attic rats, and other rodents quickly and thoroughly. We don't just remove the problem—we identify entry points, seal vulnerabilities, and implement prevention strategies to keep your home rodent-free.</p>
+                
+                <p>Beyond rodent control, we offer comprehensive wildlife removal and trapping services for raccoons, squirrels, opossums, and other nuisance animals. Our <a href="https://maps.app.goo.gl/JTFkAw2zjo8jBuY17" target="_blank"><strong>rodent removal specialists</strong></a> are trained in humane handling and follow all local regulations to ensure ethical treatment of wildlife while prioritizing your safety and peace of mind.</p>
+                
+                <p>Whether you need affordable rat control, dead animal removal, or full wildlife exclusion services, Proteck Wildlife Solutions is your local partner for complete pest and animal management. We pride ourselves on fast response times, professional service, and long-lasting results that restore comfort and safety to your home.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://img.freepik.com/free-photo/man-hazmat-suit-disinfecting-public-bench-city-due-coronavirus-epidemic_637285-7950.jpg?ga=GA1.1.1652150917.1767846228&semt=ais_hybrid&w=740&q=80" class="about-image">
+                <img src="https://img.freepik.com/premium-photo/grey-chinchilla-is-sitting-balcony-cute-fluffy-pet_370059-3637.jpg?ga=GA1.1.1652150917.1767846228&semt=ais_hybrid&w=740&q=80" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="animate-on-scroll">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Rat Control & Removal</h3>
+                <p>Our expert <a href="http://proteckwildlifesolutions.com/" target="_blank"><strong>rodent removal specialists</strong></a> provide comprehensive rat control services including inspection, trapping, exclusion, and sanitation. We eliminate roof rats, attic rats, and Norway rats from your property using safe, effective methods that deliver lasting results.</p>
+            </div>
+            <div class="service-card">
+                <h3>Affordable Rat Extermination</h3>
+                <p>Get rid of rats without breaking the bank. Our <a href="https://maps.app.goo.gl/JTFkAw2zjo8jBuY17" target="_blank"><strong>affordable rat control</strong></a> services offer competitive pricing with no compromise on quality. We provide upfront estimates and customized treatment plans that fit your budget and eliminate your rodent problem completely.</p>
+            </div>
+            <div class="service-card">
+                <h3>Wildlife Removal & Trapping</h3>
+                <p>From raccoons and squirrels to opossums and snakes, our professional <a href="http://proteckwildlifesolutions.com/" target="_blank"><strong>wildlife removal</strong></a> team safely captures and relocates nuisance animals. We use humane trapping methods and provide complete exclusion services to prevent future intrusions.</p>
+            </div>
+            <div class="service-card">
+                <h3>Dead Animal Removal</h3>
+                <p>Dealing with unpleasant odors or discovered a deceased animal on your property? Our <a href="https://maps.app.goo.gl/JTFkAw2zjo8jBuY17" target="_blank"><strong>dead animal removal</strong></a> service provides fast, professional cleanup and odor elimination. We locate, remove, and sanitize affected areas to restore your home's comfort.</p>
+            </div>
+            <div class="service-card">
+                <h3>Attic & Crawlspace Cleanup</h3>
+                <p>Rodent infestations often leave behind contaminated insulation, droppings, and nesting materials. Our team provides thorough attic decontamination, insulation replacement, and sanitization services that eliminate health hazards and restore your attic to safe, clean condition.</p>
+            </div>
+            <div class="service-card">
+                <h3>Exclusion & Prevention</h3>
+                <p>The best pest control is prevention. Our <a href="http://proteckwildlifesolutions.com/" target="_blank"><strong>rodent removal specialists</strong></a> identify and seal entry points, install exclusion barriers, and implement long-term prevention strategies that keep rats, mice, and wildlife out of your home permanently.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="animate-on-scroll">
+        <h2 class="section-title">Why Choose Proteck Wildlife Solutions, LLC?</h2>
+        <div class="blog-grid">
+            <article class="blog-article">
+                <h3>Certified Rodent Removal Specialists</h3>
+                <p>Our team consists of highly trained and certified rodent removal specialists with years of hands-on experience in wildlife control and pest management. We stay current with the latest techniques, safety protocols, and industry standards to provide you with the most effective and humane solutions available.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Fast Response & Local Service</h3>
+                <p>As a locally owned company serving Winter Springs, Orlando, and Lake Mary, we understand the urgency of wildlife and rodent problems. We offer same-day or next-day service appointments, rapid response times, and flexible scheduling to fit your needs. When you call, you speak directly with local professionals who care about your community.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Comprehensive & Guaranteed Solutions</h3>
+                <p>We don't just treat symptoms—we solve the root cause. Our complete approach includes inspection, removal, exclusion, cleanup, and prevention. Every service comes backed by our satisfaction guarantee, ensuring that your rodent or wildlife problem is resolved completely and won't return.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="animate-on-scroll">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">How quickly can you respond to a rodent emergency?</div>
+                <div class="faq-answer">
+                    <p>We understand that rodent infestations require immediate attention. Proteck Wildlife Solutions offers same-day or next-day service in most cases throughout Winter Springs, Orlando, and Lake Mary. When you call us at 407-606-5117, we'll schedule an inspection as quickly as possible and begin treatment right away to protect your home and family.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Are your rodent removal methods safe for pets and children?</div>
+                <div class="faq-answer">
+                    <p>Absolutely. As professional rodent removal specialists, we prioritize the safety of your family and pets in every service we provide. We use targeted trapping methods, child-resistant bait stations when necessary, and non-toxic exclusion techniques. Our team will explain all safety measures during your consultation and ensure your home remains safe throughout the treatment process.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What's included in your rat control service?</div>
+                <div class="faq-answer">
+                    <p>Our comprehensive rat control service includes a thorough property inspection, identification of entry points, strategic trap placement, rodent removal, exclusion work to seal entry points, sanitation of affected areas, and follow-up visits to ensure complete elimination. We also provide recommendations for ongoing prevention to keep your home rodent-free long-term.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you offer warranties or guarantees on your services?</div>
+                <div class="faq-answer">
+                    <p>Yes! We stand behind our work with a satisfaction guarantee. If rodents return within the warranty period after we've completed exclusion work, we'll return to address the issue at no additional charge. The specific terms vary by service type, and we'll explain all warranty details before beginning any work on your property.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How much does rodent removal cost?</div>
+                <div class="faq-answer">
+                    <p>The cost of rodent removal varies based on the severity of the infestation, the size of your property, and the extent of exclusion work needed. However, we pride ourselves on offering affordable rat control solutions with transparent, upfront pricing. We provide free inspections and detailed estimates before starting any work, so you'll know exactly what to expect with no hidden fees or surprises.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="animate-on-scroll">
+        <h2 class="section-title">Find Us on Google</h2>
+        <div class="location-content">
+            <div class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14960994.1208434!2d-85.536501!3d34.584898599999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e76db39a82eaa1%3A0x6f7d181d31b165a1!2sProteck%20Wildlife%20Solutions%2C%20LLC!5e1!3m2!1sen!2s!4v1767845372060!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><strong>Proteck Wildlife Solutions, LLC</strong></p>
+                <p>Winter Springs, FL 32708</p>
+                <p><a href="tel:407-606-5117">407-606-5117</a></p>
+                <p><a href="https://www.proteckwildlifesolutions.com/" target="_blank">www.proteckwildlifesolutions.com</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="https://proteckwildlifesolutions.com/">Rat Control</a>
+                <a href="https://proteckwildlifesolutions.com/">Rodent Removal Specialists</a>
+                <a href="https://proteckwildlifesolutions.com/">Rat Removal Near Me</a>
+                <a href="https://proteckwildlifesolutions.com/">Rat Exterminator</a>
+                <a href="https://proteckwildlifesolutions.com/">Get Rid Of Rats, Roof Rats</a>
+                <a href="https://proteckwildlifesolutions.com/">Attic Rats</a>
+            </div>
+            <div class="footer-section">
+                <h3>About Our Rodent Removal Specialists </h3>
+                <p>Our rodent removal specialists provide fast, safe, and effective solutions to eliminate rats and mice from your property. With expert techniques and preventative care, we ensure long-term protection and peace of mind.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Copyright © 2026 Proteck Wildlife Solutions, all rights reserved.
+
+</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+                document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+                
+                // Toggle current FAQ
+                if (!isActive) {
+                    answer.classList.add('active');
+                    question.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Service Cards Stagger Animation
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+</body>
+</html>
